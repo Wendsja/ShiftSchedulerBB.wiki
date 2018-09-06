@@ -3,22 +3,23 @@
 In this sections we want to keep record of all known constraints so far and further facts about the manually scheduling process.
 
 
-* during a week the following normal shift and *Nachtbereitschaft* (**NB**) tables applies:
-	* normal shift table
-| Monday - Friday   || Saterday, Sunday, Holiday ||
-|:------------------:|::|:-------------------:|::|
-| #Workers | Time Slot | #Workers | Time Slot       |
-| 1        | 6 - 14  | 1        | 8 - 15         |
-| 1        | 14 - 20 | 1        | 9 - 17         |
-| 2        | 13 - 21 | 1        | 14 - 20        |
-|          |         | 1        | 13 - 21        |
-	* NB shift table
-| Sunday - Thursday                 || Friday, Saterday, Holiday       ||
-|:-------------------------------:|::|:-----------------------------:|::|
-| #Workers | Time Slot               | #Workers | Time Slot             |
-| 1        | 20 - 22                 | 1        | 20 - 22               |
-| ^        | 22 - 6 "Bereitschaft"   | ^        | 22 - 8 "Bereitschaft" |
-| ^        | 6 - 8                   | ^        |                       |
+* normal shift table:
+
+| Monday - Friday |           | Saterday, Sunday, Holiday |                |
+| :-------------: | :-------: | :-----------------------: | :------------: |
+| #Workers        | Time Slot | #Workers                  | Time Slot      |
+| 1               | 6 - 14    | 1                         | 8 - 15         |
+| 1               | 14 - 20   | 1                         | 9 - 17         |
+| 2               | 13 - 21   | 1                         | 14 - 20        |
+|                 |           | 1                         | 13 - 21        |
+* *Nachtbereitschaft* (**NB**) shift table:
+
+| Sunday - Thursday |                       | Friday, Saterday, Holiday |                       |
+| :---------------: | :-------------------: | :-----------------------: | :-------------------: |
+| #Workers          | Time Slot             | #Workers                  | Time Slot             |
+| 1                 | 20 - 22               | 1                         | 20 - 22               |
+|                   | 22 - 6 "Bereitschaft" |                           | 22 - 8 "Bereitschaft" |
+|                   | 6 - 8                 |                           |                       |
 
 * only specific employees are allowed to do 'NB' shifts
 * employess can be devided into:

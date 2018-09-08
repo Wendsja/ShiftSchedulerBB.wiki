@@ -5,7 +5,7 @@ In this sections we want to keep record of all known constraints so far and furt
 
 * normal shift table:
 
-| Monday - Friday |           | Saterday, Sunday, Holiday |                |
+| Monday - Friday |           | Saturday, Sunday, Holiday |                |
 | :-------------: | :-------: | :-----------------------: | :------------: |
 | #Workers        | Time Slot | #Workers                  | Time Slot      |
 | 1               | 6 - 14    | 1                         | 8 - 15         |
@@ -14,19 +14,22 @@ In this sections we want to keep record of all known constraints so far and furt
 |                 |           | 1                         | 13 - 21        |
 * *Nachtbereitschaft* (**NB**) shift table:
 
-| Sunday - Thursday |                       | Friday, Saterday, Holiday |                       |
+| Sunday - Thursday |                       | Friday, Saturday, Holiday |                       |
 | :---------------: | :-------------------: | :-----------------------: | :-------------------: |
 | #Workers          | Time Slot             | #Workers                  | Time Slot             |
 | 1                 | 20 - 22               | 1                         | 20 - 22               |
 |                   | 22 - 6 "Bereitschaft" |                           | 22 - 8 "Bereitschaft" |
 |                   | 6 - 8                 |                           |                       |
 
-* only specific employees are allowed to do 'NB' shifts
+* only specific employees are allowed to do NB shifts
 * employess can be devided into:
 	* *Fachkräfte* **FK**
 	* *Hilfskräfte* **HK**
+* at this times there has to be at least one FK available:
+    - Monday - Friday: 6 - 21
+    - Saturday, Sunday, Holiday: 8 - 21
 * employees are allowed to work part time, to save and reduce overtime
-* #days off = #Saterdays + #Sunday + #Holidays
+* #days off = #Saturdays + #Sunday + #Holidays
 * employees are not aloud to work more then 10 days in a row (#working hours doesn't matter)
 	* if employee works 10 days in a row, 3 days off have to follow (or even 4 days if employee wants to)
 * between end of the last shift and start of the next one has to be a gap of at least 10 hours

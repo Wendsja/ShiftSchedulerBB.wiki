@@ -5,16 +5,16 @@ In this sections we want to keep record of all known constraints so far and furt
 
 * normal shift table:
 
-| Monday - Friday |           | Saturday, Sunday, Holiday |                |
-| :-------------: | :-------: | :-----------------------: | :------------: |
-| #Workers        | Time Slot | #Workers                  | Time Slot      |
-| 1               | 6 - 14    | 1                         | 8 - 15         |
-| 1               | 14 - 20   | 1                         | 9 - 17         |
-| 2               | 13 - 21   | 1                         | 14 - 20        |
-|                 |           | 1                         | 13 - 21        |
+| Monday - Friday |           |      |Saturday, Sunday, Holiday |                |      |
+| :-------------: | :-------: | :--: |:-----------------------: | :------------: | :--: |
+| #Workers        | Time Slot | Name | #Workers                 | Time Slot      | Name |  
+| 1               | 6 - 14    | WD1  | 1                        | 8 - 15         | WE1  |
+| 1               | 14 - 20   | WD2  | 1                        | 9 - 17         | WE2  |
+| 2               | 13 - 21   | WD3  | 1                        | 14 - 20        | WE3  |
+|                 |           |      | 1                        | 13 - 21        | WE4  |
 * *Nachtbereitschaft* (**NB**) shift table:
 
-| Sunday - Thursday |                       | Friday, Saturday, Holiday |                       |
+| Sunday - Thursday | Name: NB1             | Friday, Saturday, Holiday | Name: NB2             |
 | :---------------: | :-------------------: | :-----------------------: | :-------------------: |
 | #Workers          | Time Slot             | #Workers                  | Time Slot             |
 | 1                 | 20 - 22               | 1                         | 20 - 22               |
